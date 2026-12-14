@@ -1,0 +1,4 @@
+data/synthetic*/
+tests/test_host
+__pycache__/
+.venv/

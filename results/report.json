@@ -1,0 +1,20 @@
+{
+  "data": "data/synthetic",
+  "windows": 2040,
+  "leaky_split_acc": 1.0,
+  "held_out_rep_acc": 0.990686274509804,
+  "cross_session_acc": 0.9666666666666667,
+  "features": [
+    "ch0_mav",
+    "ch0_rms",
+    "ch0_wl",
+    "ch0_zc",
+    "ch0_ssc",
+    "ch1_mav",
+    "ch1_rms",
+    "ch1_wl",
+    "ch1_zc",
+    "ch1_ssc"
+  ],
+  "mcu_params": 281
+}
